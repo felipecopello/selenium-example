@@ -1,0 +1,8 @@
+<suite name="Suite" parallel="classes" thread-count="2">
+  <test name="ExampleTests">
+    <classes>
+      <class name="com.example.tests.LoginTest"/>
+      <class name="com.example.tests.NotificationTest"/>
+    </classes>
+  </test>
+</suite>
